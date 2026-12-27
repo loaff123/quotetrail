@@ -1,5 +1,7 @@
 # QuoteTrail
 
+[Try QuoteTrail · 在线体验](https://loaff123.github.io/quotetrail/)
+
 "The living" occurs in both drafts of the Gettysburg Address. Keeping the Nicolay highlight on those words in the Hay draft costs at least 242 edits. The documents can be aligned in 237. An exact search alone misses that difference.
 
 QuoteTrail helps editors check which plain-text annotations can move automatically under a stated edit model. Try the second bell example. Choose each of the two locations, then break the highlight. All three explanations cost 15 edits. The strip shows where the paths differ. Use **Edit texts** and select a passage in A with the pointer or Shift and arrow keys. Switch to **Nicolay → Hay** and allow five extra edits to see the historical example change.
