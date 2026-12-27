@@ -1,0 +1,31 @@
+{
+  "input": {
+    "source": "aa",
+    "target": "a",
+    "start": 0,
+    "end": 1,
+    "slack": 0,
+    "exact": "a"
+  },
+  "distance": 1,
+  "status": "ambiguous",
+  "placements": [
+    {
+      "at": 0,
+      "cost": 1
+    }
+  ],
+  "breakCost": 1,
+  "witnesses": [
+    {
+      "at": 0,
+      "cost": 1,
+      "ops": "=D"
+    },
+    {
+      "at": null,
+      "cost": 1,
+      "ops": "D="
+    }
+  ]
+}

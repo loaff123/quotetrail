@@ -1,0 +1,1 @@
+Exhaustive paths {"seed":1592642302,"binaryPairs":961,"multilingualPairs":160,"paths":268665,"spans":8364,"audits":15634,"witnesses":33800,"jointFeasible":11404,"jointImpossible":21282}

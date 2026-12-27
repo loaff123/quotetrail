@@ -1,0 +1,4068 @@
+{
+  "summary": {
+    "distance": 237,
+    "words": 239,
+    "forced": 213,
+    "ambiguous": 8,
+    "broken": 18,
+    "fixed": {
+      "forcedCorrect": 24,
+      "ambiguousPossible": 0,
+      "impossible": 215,
+      "abstain": 0
+    },
+    "first": {
+      "forcedCorrect": 107,
+      "ambiguousPossible": 2,
+      "impossible": 124,
+      "abstain": 6
+    },
+    "nearest": {
+      "forcedCorrect": 164,
+      "ambiguousPossible": 4,
+      "impossible": 65,
+      "abstain": 6
+    },
+    "single": {
+      "forcedCorrect": 213,
+      "ambiguousPossible": 4,
+      "impossible": 0,
+      "abstain": 22
+    }
+  },
+  "names": [
+    "fixed",
+    "first",
+    "nearest",
+    "single"
+  ],
+  "rows": [
+    {
+      "start": 0,
+      "end": 4,
+      "exact": "Four",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        0
+      ],
+      "forced": 0,
+      "choices": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "start": 5,
+      "end": 10,
+      "exact": "score",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        5
+      ],
+      "forced": 5,
+      "choices": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "start": 11,
+      "end": 14,
+      "exact": "and",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        11
+      ],
+      "forced": 11,
+      "choices": [
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "exact": "seven",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        15
+      ],
+      "forced": 15,
+      "choices": [
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "start": 21,
+      "end": 26,
+      "exact": "years",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        21
+      ],
+      "forced": 21,
+      "choices": [
+        21,
+        21,
+        21,
+        21
+      ]
+    },
+    {
+      "start": 27,
+      "end": 30,
+      "exact": "ago",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        27
+      ],
+      "forced": 27,
+      "choices": [
+        27,
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "start": 31,
+      "end": 34,
+      "exact": "our",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        31
+      ],
+      "forced": 31,
+      "choices": [
+        31,
+        1,
+        31,
+        31
+      ]
+    },
+    {
+      "start": 35,
+      "end": 42,
+      "exact": "fathers",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        35
+      ],
+      "forced": 35,
+      "choices": [
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "start": 43,
+      "end": 50,
+      "exact": "brought",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        43
+      ],
+      "forced": 43,
+      "choices": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "start": 51,
+      "end": 56,
+      "exact": "forth",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        51
+      ],
+      "forced": 51,
+      "choices": [
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "start": 58,
+      "end": 62,
+      "exact": "upon",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        58
+      ],
+      "forced": 58,
+      "choices": [
+        58,
+        58,
+        58,
+        58
+      ]
+    },
+    {
+      "start": 63,
+      "end": 67,
+      "exact": "this",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        63
+      ],
+      "forced": 63,
+      "choices": [
+        63,
+        63,
+        63,
+        63
+      ]
+    },
+    {
+      "start": 68,
+      "end": 77,
+      "exact": "continent",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        68
+      ],
+      "forced": 68,
+      "choices": [
+        68,
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "start": 79,
+      "end": 80,
+      "exact": "a",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        79
+      ],
+      "forced": 79,
+      "choices": [
+        79,
+        11,
+        79,
+        79
+      ]
+    },
+    {
+      "start": 81,
+      "end": 84,
+      "exact": "new",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        81
+      ],
+      "forced": 81,
+      "choices": [
+        81,
+        81,
+        81,
+        81
+      ]
+    },
+    {
+      "start": 85,
+      "end": 91,
+      "exact": "nation",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        85
+      ],
+      "forced": 85,
+      "choices": [
+        85,
+        85,
+        85,
+        85
+      ]
+    },
+    {
+      "start": 93,
+      "end": 102,
+      "exact": "conceived",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        93
+      ],
+      "forced": 93,
+      "choices": [
+        93,
+        93,
+        93,
+        93
+      ]
+    },
+    {
+      "start": 103,
+      "end": 105,
+      "exact": "in",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        103
+      ],
+      "forced": 103,
+      "choices": [
+        103,
+        72,
+        103,
+        103
+      ]
+    },
+    {
+      "start": 106,
+      "end": 113,
+      "exact": "liberty",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        106,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "start": 115,
+      "end": 118,
+      "exact": "and",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        115
+      ],
+      "forced": 115,
+      "choices": [
+        115,
+        11,
+        115,
+        115
+      ]
+    },
+    {
+      "start": 119,
+      "end": 128,
+      "exact": "dedicated",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        119
+      ],
+      "forced": 119,
+      "choices": [
+        119,
+        119,
+        119,
+        119
+      ]
+    },
+    {
+      "start": 129,
+      "end": 131,
+      "exact": "to",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        129
+      ],
+      "forced": 129,
+      "choices": [
+        129,
+        129,
+        129,
+        129
+      ]
+    },
+    {
+      "start": 132,
+      "end": 135,
+      "exact": "the",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        132
+      ],
+      "forced": 132,
+      "choices": [
+        132,
+        37,
+        132,
+        132
+      ]
+    },
+    {
+      "start": 136,
+      "end": 147,
+      "exact": "proposition",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        136
+      ],
+      "forced": 136,
+      "choices": [
+        136,
+        136,
+        136,
+        136
+      ]
+    },
+    {
+      "start": 148,
+      "end": 152,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        148
+      ],
+      "forced": 148,
+      "choices": [
+        148,
+        148,
+        148,
+        148
+      ]
+    },
+    {
+      "start": 154,
+      "end": 157,
+      "exact": "all",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        153
+      ],
+      "forced": 153,
+      "choices": [
+        154,
+        153,
+        153,
+        153
+      ]
+    },
+    {
+      "start": 158,
+      "end": 161,
+      "exact": "men",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        157
+      ],
+      "forced": 157,
+      "choices": [
+        158,
+        157,
+        157,
+        157
+      ]
+    },
+    {
+      "start": 162,
+      "end": 165,
+      "exact": "are",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        161
+      ],
+      "forced": 161,
+      "choices": [
+        162,
+        161,
+        161,
+        161
+      ]
+    },
+    {
+      "start": 166,
+      "end": 173,
+      "exact": "created",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        165
+      ],
+      "forced": 165,
+      "choices": [
+        166,
+        165,
+        165,
+        165
+      ]
+    },
+    {
+      "start": 174,
+      "end": 179,
+      "exact": "equal",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        173
+      ],
+      "forced": 173,
+      "choices": [
+        174,
+        173,
+        173,
+        173
+      ]
+    },
+    {
+      "start": 183,
+      "end": 186,
+      "exact": "Now",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        181
+      ],
+      "forced": 181,
+      "choices": [
+        183,
+        181,
+        181,
+        181
+      ]
+    },
+    {
+      "start": 187,
+      "end": 189,
+      "exact": "we",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        185
+      ],
+      "forced": 185,
+      "choices": [
+        187,
+        185,
+        185,
+        185
+      ]
+    },
+    {
+      "start": 190,
+      "end": 193,
+      "exact": "are",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        188
+      ],
+      "forced": 188,
+      "choices": [
+        190,
+        161,
+        188,
+        188
+      ]
+    },
+    {
+      "start": 194,
+      "end": 201,
+      "exact": "engaged",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        192
+      ],
+      "forced": 192,
+      "choices": [
+        194,
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "start": 202,
+      "end": 204,
+      "exact": "in",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        200
+      ],
+      "forced": 200,
+      "choices": [
+        202,
+        72,
+        200,
+        200
+      ]
+    },
+    {
+      "start": 205,
+      "end": 206,
+      "exact": "a",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        203
+      ],
+      "forced": 203,
+      "choices": [
+        205,
+        11,
+        203,
+        203
+      ]
+    },
+    {
+      "start": 207,
+      "end": 212,
+      "exact": "great",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        205
+      ],
+      "forced": 205,
+      "choices": [
+        207,
+        205,
+        205,
+        205
+      ]
+    },
+    {
+      "start": 213,
+      "end": 218,
+      "exact": "civil",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        211
+      ],
+      "forced": 211,
+      "choices": [
+        213,
+        211,
+        211,
+        211
+      ]
+    },
+    {
+      "start": 219,
+      "end": 222,
+      "exact": "war",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        217
+      ],
+      "forced": 217,
+      "choices": [
+        219,
+        217,
+        217,
+        217
+      ]
+    },
+    {
+      "start": 224,
+      "end": 231,
+      "exact": "testing",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        222
+      ],
+      "forced": 222,
+      "choices": [
+        224,
+        222,
+        222,
+        222
+      ]
+    },
+    {
+      "start": 232,
+      "end": 239,
+      "exact": "whether",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        230
+      ],
+      "forced": 230,
+      "choices": [
+        232,
+        230,
+        230,
+        230
+      ]
+    },
+    {
+      "start": 240,
+      "end": 244,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        238
+      ],
+      "forced": 238,
+      "choices": [
+        240,
+        148,
+        238,
+        238
+      ]
+    },
+    {
+      "start": 245,
+      "end": 251,
+      "exact": "nation",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        243
+      ],
+      "forced": 243,
+      "choices": [
+        245,
+        85,
+        243,
+        243
+      ]
+    },
+    {
+      "start": 253,
+      "end": 255,
+      "exact": "or",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        251
+      ],
+      "forced": 251,
+      "choices": [
+        253,
+        7,
+        251,
+        251
+      ]
+    },
+    {
+      "start": 256,
+      "end": 259,
+      "exact": "any",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        254
+      ],
+      "forced": 254,
+      "choices": [
+        256,
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "start": 260,
+      "end": 266,
+      "exact": "nation",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        258
+      ],
+      "forced": 258,
+      "choices": [
+        260,
+        85,
+        258,
+        258
+      ]
+    },
+    {
+      "start": 267,
+      "end": 269,
+      "exact": "so",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        266
+      ],
+      "forced": 266,
+      "choices": [
+        267,
+        266,
+        266,
+        266
+      ]
+    },
+    {
+      "start": 270,
+      "end": 279,
+      "exact": "conceived",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        269
+      ],
+      "forced": 269,
+      "choices": [
+        270,
+        93,
+        269,
+        269
+      ]
+    },
+    {
+      "start": 281,
+      "end": 284,
+      "exact": "and",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        280
+      ],
+      "forced": 280,
+      "choices": [
+        281,
+        11,
+        280,
+        280
+      ]
+    },
+    {
+      "start": 285,
+      "end": 287,
+      "exact": "so",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        284
+      ],
+      "forced": 284,
+      "choices": [
+        285,
+        266,
+        284,
+        284
+      ]
+    },
+    {
+      "start": 288,
+      "end": 297,
+      "exact": "dedicated",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        287
+      ],
+      "forced": 287,
+      "choices": [
+        288,
+        119,
+        287,
+        287
+      ]
+    },
+    {
+      "start": 299,
+      "end": 302,
+      "exact": "can",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        298
+      ],
+      "forced": 298,
+      "choices": [
+        299,
+        298,
+        298,
+        298
+      ]
+    },
+    {
+      "start": 303,
+      "end": 307,
+      "exact": "long",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        302
+      ],
+      "forced": 302,
+      "choices": [
+        303,
+        302,
+        302,
+        302
+      ]
+    },
+    {
+      "start": 308,
+      "end": 314,
+      "exact": "endure",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        307
+      ],
+      "forced": 307,
+      "choices": [
+        308,
+        307,
+        307,
+        307
+      ]
+    },
+    {
+      "start": 316,
+      "end": 318,
+      "exact": "We",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        315
+      ],
+      "forced": 315,
+      "choices": [
+        316,
+        315,
+        315,
+        315
+      ]
+    },
+    {
+      "start": 319,
+      "end": 322,
+      "exact": "are",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        318
+      ],
+      "forced": 318,
+      "choices": [
+        319,
+        161,
+        318,
+        318
+      ]
+    },
+    {
+      "start": 323,
+      "end": 326,
+      "exact": "met",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        322
+      ],
+      "forced": 322,
+      "choices": [
+        323,
+        322,
+        322,
+        322
+      ]
+    },
+    {
+      "start": 327,
+      "end": 329,
+      "exact": "on",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        331
+      ],
+      "forced": 331,
+      "choices": [
+        327,
+        60,
+        331,
+        331
+      ]
+    },
+    {
+      "start": 330,
+      "end": 331,
+      "exact": "a",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        334
+      ],
+      "forced": 334,
+      "choices": [
+        330,
+        11,
+        334,
+        334
+      ]
+    },
+    {
+      "start": 332,
+      "end": 337,
+      "exact": "great",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        336
+      ],
+      "forced": 336,
+      "choices": [
+        332,
+        205,
+        336,
+        336
+      ]
+    },
+    {
+      "start": 338,
+      "end": 344,
+      "exact": "battle",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        342
+      ],
+      "forced": 342,
+      "choices": [
+        338,
+        342,
+        342,
+        342
+      ]
+    },
+    {
+      "start": 345,
+      "end": 350,
+      "exact": "field",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        348
+      ],
+      "forced": 348,
+      "choices": [
+        345,
+        348,
+        348,
+        348
+      ]
+    },
+    {
+      "start": 351,
+      "end": 353,
+      "exact": "of",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        354
+      ],
+      "forced": 354,
+      "choices": [
+        351,
+        354,
+        354,
+        354
+      ]
+    },
+    {
+      "start": 354,
+      "end": 358,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        357
+      ],
+      "forced": 357,
+      "choices": [
+        354,
+        148,
+        357,
+        357
+      ]
+    },
+    {
+      "start": 359,
+      "end": 362,
+      "exact": "war",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        362
+      ],
+      "forced": 362,
+      "choices": [
+        359,
+        217,
+        362,
+        362
+      ]
+    },
+    {
+      "start": 364,
+      "end": 366,
+      "exact": "We",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        367
+      ],
+      "forced": 367,
+      "choices": [
+        364,
+        315,
+        367,
+        367
+      ]
+    },
+    {
+      "start": 367,
+      "end": 371,
+      "exact": "have",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        370
+      ],
+      "forced": 370,
+      "choices": [
+        367,
+        370,
+        370,
+        370
+      ]
+    },
+    {
+      "start": 372,
+      "end": 376,
+      "exact": "come",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        375
+      ],
+      "forced": 375,
+      "choices": [
+        372,
+        375,
+        375,
+        375
+      ]
+    },
+    {
+      "start": 377,
+      "end": 379,
+      "exact": "to",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        380
+      ],
+      "forced": 380,
+      "choices": [
+        377,
+        129,
+        380,
+        380
+      ]
+    },
+    {
+      "start": 380,
+      "end": 388,
+      "exact": "dedicate",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        383
+      ],
+      "forced": 383,
+      "choices": [
+        380,
+        119,
+        383,
+        383
+      ]
+    },
+    {
+      "start": 389,
+      "end": 390,
+      "exact": "a",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        392
+      ],
+      "forced": 392,
+      "choices": [
+        389,
+        11,
+        388,
+        392
+      ]
+    },
+    {
+      "start": 391,
+      "end": 398,
+      "exact": "portion",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        394
+      ],
+      "forced": 394,
+      "choices": [
+        391,
+        394,
+        394,
+        394
+      ]
+    },
+    {
+      "start": 399,
+      "end": 401,
+      "exact": "of",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        402
+      ],
+      "forced": 402,
+      "choices": [
+        399,
+        354,
+        402,
+        402
+      ]
+    },
+    {
+      "start": 402,
+      "end": 404,
+      "exact": "it",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        405
+      ],
+      "forced": 405,
+      "choices": [
+        402,
+        142,
+        405,
+        405
+      ]
+    },
+    {
+      "start": 406,
+      "end": 408,
+      "exact": "as",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        408
+      ],
+      "forced": 408,
+      "choices": [
+        406,
+        408,
+        408,
+        408
+      ]
+    },
+    {
+      "start": 409,
+      "end": 410,
+      "exact": "a",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        411
+      ],
+      "forced": 411,
+      "choices": [
+        409,
+        11,
+        408,
+        411
+      ]
+    },
+    {
+      "start": 411,
+      "end": 416,
+      "exact": "final",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        413
+      ],
+      "forced": 413,
+      "choices": [
+        411,
+        413,
+        413,
+        413
+      ]
+    },
+    {
+      "start": 417,
+      "end": 424,
+      "exact": "resting",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        419
+      ],
+      "forced": 419,
+      "choices": [
+        417,
+        419,
+        419,
+        419
+      ]
+    },
+    {
+      "start": 425,
+      "end": 430,
+      "exact": "place",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        427
+      ],
+      "forced": 427,
+      "choices": [
+        425,
+        427,
+        427,
+        427
+      ]
+    },
+    {
+      "start": 431,
+      "end": 434,
+      "exact": "for",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        433
+      ],
+      "forced": 433,
+      "choices": [
+        431,
+        51,
+        433,
+        433
+      ]
+    },
+    {
+      "start": 435,
+      "end": 440,
+      "exact": "those",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        437
+      ],
+      "forced": 437,
+      "choices": [
+        435,
+        437,
+        437,
+        437
+      ]
+    },
+    {
+      "start": 441,
+      "end": 444,
+      "exact": "who",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        443
+      ],
+      "forced": 443,
+      "choices": [
+        441,
+        443,
+        443,
+        443
+      ]
+    },
+    {
+      "start": 445,
+      "end": 449,
+      "exact": "died",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        445,
+        1269,
+        1269,
+        null
+      ]
+    },
+    {
+      "start": 450,
+      "end": 454,
+      "exact": "here",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        450,
+        326,
+        447,
+        null
+      ]
+    },
+    {
+      "start": 456,
+      "end": 460,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        469
+      ],
+      "forced": 469,
+      "choices": [
+        456,
+        148,
+        469,
+        469
+      ]
+    },
+    {
+      "start": 461,
+      "end": 464,
+      "exact": "the",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        461,
+        37,
+        457,
+        null
+      ]
+    },
+    {
+      "start": 465,
+      "end": 471,
+      "exact": "nation",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        479
+      ],
+      "forced": 479,
+      "choices": [
+        465,
+        85,
+        479,
+        479
+      ]
+    },
+    {
+      "start": 472,
+      "end": 477,
+      "exact": "might",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        486
+      ],
+      "forced": 486,
+      "choices": [
+        472,
+        486,
+        486,
+        486
+      ]
+    },
+    {
+      "start": 478,
+      "end": 482,
+      "exact": "live",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        492
+      ],
+      "forced": 492,
+      "choices": [
+        478,
+        463,
+        492,
+        492
+      ]
+    },
+    {
+      "start": 484,
+      "end": 488,
+      "exact": "This",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        484,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "start": 489,
+      "end": 491,
+      "exact": "we",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        489,
+        185,
+        539,
+        null
+      ]
+    },
+    {
+      "start": 492,
+      "end": 495,
+      "exact": "may",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        492,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "start": 497,
+      "end": 499,
+      "exact": "in",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        519
+      ],
+      "forced": null,
+      "choices": [
+        497,
+        72,
+        519,
+        null
+      ]
+    },
+    {
+      "start": 500,
+      "end": 503,
+      "exact": "all",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        500,
+        153,
+        635,
+        null
+      ]
+    },
+    {
+      "start": 504,
+      "end": 513,
+      "exact": "propriety",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        504,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "start": 514,
+      "end": 516,
+      "exact": "do",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        549
+      ],
+      "forced": null,
+      "choices": [
+        514,
+        549,
+        549,
+        null
+      ]
+    },
+    {
+      "start": 518,
+      "end": 521,
+      "exact": "But",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        559
+      ],
+      "forced": 559,
+      "choices": [
+        518,
+        559,
+        559,
+        559
+      ]
+    },
+    {
+      "start": 523,
+      "end": 525,
+      "exact": "in",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        563
+      ],
+      "forced": 563,
+      "choices": [
+        523,
+        72,
+        519,
+        563
+      ]
+    },
+    {
+      "start": 526,
+      "end": 527,
+      "exact": "a",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        566
+      ],
+      "forced": 566,
+      "choices": [
+        526,
+        11,
+        523,
+        566
+      ]
+    },
+    {
+      "start": 528,
+      "end": 534,
+      "exact": "larger",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        568
+      ],
+      "forced": 568,
+      "choices": [
+        528,
+        568,
+        568,
+        568
+      ]
+    },
+    {
+      "start": 535,
+      "end": 540,
+      "exact": "sense",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        575
+      ],
+      "forced": 575,
+      "choices": [
+        535,
+        575,
+        575,
+        575
+      ]
+    },
+    {
+      "start": 542,
+      "end": 544,
+      "exact": "we",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        581
+      ],
+      "forced": 581,
+      "choices": [
+        542,
+        185,
+        539,
+        581
+      ]
+    },
+    {
+      "start": 545,
+      "end": 548,
+      "exact": "can",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        584
+      ],
+      "forced": 584,
+      "choices": [
+        545,
+        298,
+        584,
+        584
+      ]
+    },
+    {
+      "start": 549,
+      "end": 552,
+      "exact": "not",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        588
+      ],
+      "forced": 588,
+      "choices": [
+        549,
+        588,
+        588,
+        588
+      ]
+    },
+    {
+      "start": 553,
+      "end": 561,
+      "exact": "dedicate",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        592
+      ],
+      "forced": 592,
+      "choices": [
+        553,
+        119,
+        592,
+        592
+      ]
+    },
+    {
+      "start": 562,
+      "end": 564,
+      "exact": "we",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        601
+      ],
+      "forced": 601,
+      "choices": [
+        562,
+        185,
+        581,
+        601
+      ]
+    },
+    {
+      "start": 565,
+      "end": 568,
+      "exact": "can",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        604
+      ],
+      "forced": 604,
+      "choices": [
+        565,
+        298,
+        584,
+        604
+      ]
+    },
+    {
+      "start": 569,
+      "end": 572,
+      "exact": "not",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        608
+      ],
+      "forced": 608,
+      "choices": [
+        569,
+        588,
+        588,
+        608
+      ]
+    },
+    {
+      "start": 573,
+      "end": 583,
+      "exact": "consecrate",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        612
+      ],
+      "forced": 612,
+      "choices": [
+        573,
+        612,
+        612,
+        612
+      ]
+    },
+    {
+      "start": 584,
+      "end": 586,
+      "exact": "we",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        623
+      ],
+      "forced": 623,
+      "choices": [
+        584,
+        185,
+        581,
+        623
+      ]
+    },
+    {
+      "start": 587,
+      "end": 590,
+      "exact": "can",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        626
+      ],
+      "forced": 626,
+      "choices": [
+        587,
+        298,
+        584,
+        626
+      ]
+    },
+    {
+      "start": 591,
+      "end": 594,
+      "exact": "not",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        630
+      ],
+      "forced": 630,
+      "choices": [
+        591,
+        588,
+        588,
+        630
+      ]
+    },
+    {
+      "start": 595,
+      "end": 601,
+      "exact": "hallow",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        634
+      ],
+      "forced": 634,
+      "choices": [
+        595,
+        634,
+        634,
+        634
+      ]
+    },
+    {
+      "start": 603,
+      "end": 607,
+      "exact": "this",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        641
+      ],
+      "forced": 641,
+      "choices": [
+        603,
+        63,
+        641,
+        641
+      ]
+    },
+    {
+      "start": 608,
+      "end": 614,
+      "exact": "ground",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        646
+      ],
+      "forced": 646,
+      "choices": [
+        608,
+        646,
+        646,
+        646
+      ]
+    },
+    {
+      "start": 615,
+      "end": 618,
+      "exact": "The",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        654
+      ],
+      "forced": 654,
+      "choices": [
+        615,
+        654,
+        654,
+        654
+      ]
+    },
+    {
+      "start": 619,
+      "end": 624,
+      "exact": "brave",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        658
+      ],
+      "forced": 658,
+      "choices": [
+        619,
+        658,
+        658,
+        658
+      ]
+    },
+    {
+      "start": 625,
+      "end": 628,
+      "exact": "men",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        664
+      ],
+      "forced": 664,
+      "choices": [
+        625,
+        157,
+        664,
+        664
+      ]
+    },
+    {
+      "start": 630,
+      "end": 636,
+      "exact": "living",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        669
+      ],
+      "forced": 669,
+      "choices": [
+        630,
+        669,
+        669,
+        669
+      ]
+    },
+    {
+      "start": 637,
+      "end": 640,
+      "exact": "and",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        676
+      ],
+      "forced": 676,
+      "choices": [
+        637,
+        11,
+        676,
+        676
+      ]
+    },
+    {
+      "start": 641,
+      "end": 645,
+      "exact": "dead",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        680
+      ],
+      "forced": 680,
+      "choices": [
+        641,
+        680,
+        680,
+        680
+      ]
+    },
+    {
+      "start": 647,
+      "end": 650,
+      "exact": "who",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        686
+      ],
+      "forced": 686,
+      "choices": [
+        647,
+        443,
+        686,
+        686
+      ]
+    },
+    {
+      "start": 651,
+      "end": 660,
+      "exact": "struggled",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        690
+      ],
+      "forced": 690,
+      "choices": [
+        651,
+        690,
+        690,
+        690
+      ]
+    },
+    {
+      "start": 661,
+      "end": 665,
+      "exact": "here",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        701
+      ],
+      "forced": 701,
+      "choices": [
+        661,
+        326,
+        701,
+        701
+      ]
+    },
+    {
+      "start": 667,
+      "end": 671,
+      "exact": "have",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        707
+      ],
+      "forced": 707,
+      "choices": [
+        667,
+        370,
+        707,
+        707
+      ]
+    },
+    {
+      "start": 672,
+      "end": 680,
+      "exact": "hallowed",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        672,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "start": 681,
+      "end": 683,
+      "exact": "it",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        724
+      ],
+      "forced": 724,
+      "choices": [
+        681,
+        142,
+        724,
+        724
+      ]
+    },
+    {
+      "start": 685,
+      "end": 688,
+      "exact": "far",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        727
+      ],
+      "forced": 727,
+      "choices": [
+        685,
+        727,
+        727,
+        727
+      ]
+    },
+    {
+      "start": 689,
+      "end": 694,
+      "exact": "above",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        731
+      ],
+      "forced": 731,
+      "choices": [
+        689,
+        731,
+        731,
+        731
+      ]
+    },
+    {
+      "start": 695,
+      "end": 698,
+      "exact": "our",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        737
+      ],
+      "forced": 737,
+      "choices": [
+        695,
+        1,
+        737,
+        737
+      ]
+    },
+    {
+      "start": 699,
+      "end": 703,
+      "exact": "poor",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        741
+      ],
+      "forced": 741,
+      "choices": [
+        699,
+        741,
+        741,
+        741
+      ]
+    },
+    {
+      "start": 704,
+      "end": 709,
+      "exact": "power",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        746
+      ],
+      "forced": 746,
+      "choices": [
+        704,
+        746,
+        746,
+        746
+      ]
+    },
+    {
+      "start": 710,
+      "end": 712,
+      "exact": "to",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        752
+      ],
+      "forced": 752,
+      "choices": [
+        710,
+        129,
+        752,
+        752
+      ]
+    },
+    {
+      "start": 713,
+      "end": 716,
+      "exact": "add",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        755
+      ],
+      "forced": 755,
+      "choices": [
+        713,
+        755,
+        755,
+        755
+      ]
+    },
+    {
+      "start": 717,
+      "end": 719,
+      "exact": "or",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        759
+      ],
+      "forced": 759,
+      "choices": [
+        717,
+        7,
+        743,
+        759
+      ]
+    },
+    {
+      "start": 720,
+      "end": 727,
+      "exact": "detract",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        762
+      ],
+      "forced": 762,
+      "choices": [
+        720,
+        762,
+        762,
+        762
+      ]
+    },
+    {
+      "start": 729,
+      "end": 732,
+      "exact": "The",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        771
+      ],
+      "forced": 771,
+      "choices": [
+        729,
+        654,
+        771,
+        771
+      ]
+    },
+    {
+      "start": 733,
+      "end": 738,
+      "exact": "world",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        775
+      ],
+      "forced": 775,
+      "choices": [
+        733,
+        775,
+        775,
+        775
+      ]
+    },
+    {
+      "start": 739,
+      "end": 743,
+      "exact": "will",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        781
+      ],
+      "forced": 781,
+      "choices": [
+        739,
+        781,
+        781,
+        781
+      ]
+    },
+    {
+      "start": 744,
+      "end": 750,
+      "exact": "little",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        786
+      ],
+      "forced": 786,
+      "choices": [
+        744,
+        786,
+        786,
+        786
+      ]
+    },
+    {
+      "start": 751,
+      "end": 755,
+      "exact": "note",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        793
+      ],
+      "forced": 793,
+      "choices": [
+        751,
+        793,
+        793,
+        793
+      ]
+    },
+    {
+      "start": 757,
+      "end": 760,
+      "exact": "nor",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        799
+      ],
+      "forced": 799,
+      "choices": [
+        757,
+        799,
+        799,
+        799
+      ]
+    },
+    {
+      "start": 761,
+      "end": 765,
+      "exact": "long",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        803
+      ],
+      "forced": 803,
+      "choices": [
+        761,
+        302,
+        803,
+        803
+      ]
+    },
+    {
+      "start": 766,
+      "end": 774,
+      "exact": "remember",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        808
+      ],
+      "forced": 808,
+      "choices": [
+        766,
+        808,
+        808,
+        808
+      ]
+    },
+    {
+      "start": 775,
+      "end": 779,
+      "exact": "what",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        818
+      ],
+      "forced": 818,
+      "choices": [
+        775,
+        818,
+        818,
+        818
+      ]
+    },
+    {
+      "start": 780,
+      "end": 782,
+      "exact": "we",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        823
+      ],
+      "forced": 823,
+      "choices": [
+        780,
+        185,
+        748,
+        823
+      ]
+    },
+    {
+      "start": 783,
+      "end": 786,
+      "exact": "say",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        826
+      ],
+      "forced": 826,
+      "choices": [
+        783,
+        826,
+        826,
+        826
+      ]
+    },
+    {
+      "start": 787,
+      "end": 791,
+      "exact": "here",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        830
+      ],
+      "forced": 830,
+      "choices": [
+        787,
+        326,
+        830,
+        830
+      ]
+    },
+    {
+      "start": 793,
+      "end": 798,
+      "exact": "while",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        793,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "start": 799,
+      "end": 801,
+      "exact": "it",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        799,
+        142,
+        787,
+        null
+      ]
+    },
+    {
+      "start": 802,
+      "end": 805,
+      "exact": "can",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        840
+      ],
+      "forced": 840,
+      "choices": [
+        802,
+        298,
+        840,
+        840
+      ]
+    },
+    {
+      "start": 806,
+      "end": 811,
+      "exact": "never",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        844
+      ],
+      "forced": 844,
+      "choices": [
+        806,
+        844,
+        844,
+        844
+      ]
+    },
+    {
+      "start": 812,
+      "end": 818,
+      "exact": "forget",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        850
+      ],
+      "forced": 850,
+      "choices": [
+        812,
+        850,
+        850,
+        850
+      ]
+    },
+    {
+      "start": 819,
+      "end": 823,
+      "exact": "what",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        857
+      ],
+      "forced": 857,
+      "choices": [
+        819,
+        818,
+        818,
+        857
+      ]
+    },
+    {
+      "start": 824,
+      "end": 828,
+      "exact": "they",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        862
+      ],
+      "forced": 862,
+      "choices": [
+        824,
+        862,
+        862,
+        862
+      ]
+    },
+    {
+      "start": 829,
+      "end": 832,
+      "exact": "did",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        867
+      ],
+      "forced": 867,
+      "choices": [
+        829,
+        867,
+        867,
+        867
+      ]
+    },
+    {
+      "start": 833,
+      "end": 837,
+      "exact": "here",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        871
+      ],
+      "forced": 871,
+      "choices": [
+        833,
+        326,
+        830,
+        871
+      ]
+    },
+    {
+      "start": 840,
+      "end": 842,
+      "exact": "It",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        877
+      ],
+      "forced": 877,
+      "choices": [
+        840,
+        498,
+        877,
+        877
+      ]
+    },
+    {
+      "start": 843,
+      "end": 845,
+      "exact": "is",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        880
+      ],
+      "forced": null,
+      "choices": [
+        843,
+        65,
+        880,
+        880
+      ]
+    },
+    {
+      "start": 846,
+      "end": 852,
+      "exact": "rather",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        903
+      ],
+      "forced": null,
+      "choices": [
+        846,
+        903,
+        903,
+        null
+      ]
+    },
+    {
+      "start": 853,
+      "end": 856,
+      "exact": "for",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        853,
+        51,
+        850,
+        null
+      ]
+    },
+    {
+      "start": 857,
+      "end": 859,
+      "exact": "us",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        857,
+        887,
+        887,
+        null
+      ]
+    },
+    {
+      "start": 861,
+      "end": 864,
+      "exact": "the",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        960
+      ],
+      "forced": null,
+      "choices": [
+        861,
+        37,
+        862,
+        960
+      ]
+    },
+    {
+      "start": 865,
+      "end": 871,
+      "exact": "living",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        865,
+        669,
+        895,
+        null
+      ]
+    },
+    {
+      "start": 873,
+      "end": 875,
+      "exact": "we",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        873,
+        185,
+        823,
+        null
+      ]
+    },
+    {
+      "start": 876,
+      "end": 880,
+      "exact": "here",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        876,
+        326,
+        871,
+        null
+      ]
+    },
+    {
+      "start": 881,
+      "end": 883,
+      "exact": "be",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        1025
+      ],
+      "forced": null,
+      "choices": [
+        881,
+        108,
+        913,
+        1025
+      ]
+    },
+    {
+      "start": 884,
+      "end": 893,
+      "exact": "dedicated",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1033
+      ],
+      "forced": 1033,
+      "choices": [
+        884,
+        119,
+        916,
+        1033
+      ]
+    },
+    {
+      "start": 894,
+      "end": 896,
+      "exact": "to",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1043
+      ],
+      "forced": 1043,
+      "choices": [
+        894,
+        129,
+        910,
+        1043
+      ]
+    },
+    {
+      "start": 897,
+      "end": 900,
+      "exact": "the",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1046
+      ],
+      "forced": 1046,
+      "choices": [
+        897,
+        37,
+        891,
+        1046
+      ]
+    },
+    {
+      "start": 901,
+      "end": 906,
+      "exact": "great",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1050
+      ],
+      "forced": 1050,
+      "choices": [
+        901,
+        205,
+        1050,
+        1050
+      ]
+    },
+    {
+      "start": 907,
+      "end": 911,
+      "exact": "task",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1056
+      ],
+      "forced": 1056,
+      "choices": [
+        907,
+        1056,
+        1056,
+        1056
+      ]
+    },
+    {
+      "start": 912,
+      "end": 921,
+      "exact": "remaining",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1061
+      ],
+      "forced": 1061,
+      "choices": [
+        912,
+        1061,
+        1061,
+        1061
+      ]
+    },
+    {
+      "start": 922,
+      "end": 928,
+      "exact": "before",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1071
+      ],
+      "forced": 1071,
+      "choices": [
+        922,
+        1071,
+        1071,
+        1071
+      ]
+    },
+    {
+      "start": 929,
+      "end": 931,
+      "exact": "us",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1078
+      ],
+      "forced": 1078,
+      "choices": [
+        929,
+        887,
+        887,
+        1078
+      ]
+    },
+    {
+      "start": 933,
+      "end": 937,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1081
+      ],
+      "forced": 1081,
+      "choices": [
+        933,
+        148,
+        1081,
+        1081
+      ]
+    },
+    {
+      "start": 939,
+      "end": 943,
+      "exact": "from",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1086
+      ],
+      "forced": 1086,
+      "choices": [
+        939,
+        1086,
+        1086,
+        1086
+      ]
+    },
+    {
+      "start": 944,
+      "end": 949,
+      "exact": "these",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1091
+      ],
+      "forced": 1091,
+      "choices": [
+        944,
+        1091,
+        1091,
+        1091
+      ]
+    },
+    {
+      "start": 950,
+      "end": 957,
+      "exact": "honored",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1097
+      ],
+      "forced": 1097,
+      "choices": [
+        950,
+        1097,
+        1097,
+        1097
+      ]
+    },
+    {
+      "start": 958,
+      "end": 962,
+      "exact": "dead",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1105
+      ],
+      "forced": 1105,
+      "choices": [
+        958,
+        680,
+        1105,
+        1105
+      ]
+    },
+    {
+      "start": 963,
+      "end": 965,
+      "exact": "we",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1110
+      ],
+      "forced": 1110,
+      "choices": [
+        963,
+        185,
+        823,
+        1110
+      ]
+    },
+    {
+      "start": 966,
+      "end": 970,
+      "exact": "take",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1113
+      ],
+      "forced": 1113,
+      "choices": [
+        966,
+        1113,
+        1113,
+        1113
+      ]
+    },
+    {
+      "start": 971,
+      "end": 980,
+      "exact": "increased",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1118
+      ],
+      "forced": 1118,
+      "choices": [
+        971,
+        1118,
+        1118,
+        1118
+      ]
+    },
+    {
+      "start": 981,
+      "end": 989,
+      "exact": "devotion",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1128
+      ],
+      "forced": 1128,
+      "choices": [
+        981,
+        1128,
+        1128,
+        1128
+      ]
+    },
+    {
+      "start": 990,
+      "end": 992,
+      "exact": "to",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1137
+      ],
+      "forced": 1137,
+      "choices": [
+        990,
+        129,
+        1022,
+        1137
+      ]
+    },
+    {
+      "start": 993,
+      "end": 997,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1140
+      ],
+      "forced": 1140,
+      "choices": [
+        993,
+        148,
+        1081,
+        1140
+      ]
+    },
+    {
+      "start": 998,
+      "end": 1003,
+      "exact": "cause",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1145
+      ],
+      "forced": 1145,
+      "choices": [
+        998,
+        1145,
+        1145,
+        1145
+      ]
+    },
+    {
+      "start": 1004,
+      "end": 1007,
+      "exact": "for",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1151
+      ],
+      "forced": 1151,
+      "choices": [
+        1004,
+        51,
+        1015,
+        1151
+      ]
+    },
+    {
+      "start": 1008,
+      "end": 1013,
+      "exact": "which",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1155
+      ],
+      "forced": 1155,
+      "choices": [
+        1008,
+        954,
+        954,
+        1155
+      ]
+    },
+    {
+      "start": 1014,
+      "end": 1018,
+      "exact": "they",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1161
+      ],
+      "forced": 1161,
+      "choices": [
+        1014,
+        862,
+        960,
+        1161
+      ]
+    },
+    {
+      "start": 1019,
+      "end": 1023,
+      "exact": "here",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1166
+      ],
+      "forced": 1166,
+      "choices": [
+        1019,
+        326,
+        1028,
+        1166
+      ]
+    },
+    {
+      "start": 1025,
+      "end": 1029,
+      "exact": "gave",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1171
+      ],
+      "forced": 1171,
+      "choices": [
+        1025,
+        452,
+        1171,
+        1171
+      ]
+    },
+    {
+      "start": 1030,
+      "end": 1033,
+      "exact": "the",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1176
+      ],
+      "forced": 1176,
+      "choices": [
+        1030,
+        37,
+        1046,
+        1176
+      ]
+    },
+    {
+      "start": 1034,
+      "end": 1038,
+      "exact": "last",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1180
+      ],
+      "forced": 1180,
+      "choices": [
+        1034,
+        1180,
+        1180,
+        1180
+      ]
+    },
+    {
+      "start": 1039,
+      "end": 1043,
+      "exact": "full",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1185
+      ],
+      "forced": 1185,
+      "choices": [
+        1039,
+        1185,
+        1185,
+        1185
+      ]
+    },
+    {
+      "start": 1044,
+      "end": 1051,
+      "exact": "measure",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1190
+      ],
+      "forced": 1190,
+      "choices": [
+        1044,
+        1190,
+        1190,
+        1190
+      ]
+    },
+    {
+      "start": 1052,
+      "end": 1054,
+      "exact": "of",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1198
+      ],
+      "forced": 1198,
+      "choices": [
+        1052,
+        354,
+        1198,
+        1198
+      ]
+    },
+    {
+      "start": 1055,
+      "end": 1063,
+      "exact": "devotion",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1201
+      ],
+      "forced": 1201,
+      "choices": [
+        1055,
+        1128,
+        1128,
+        1201
+      ]
+    },
+    {
+      "start": 1064,
+      "end": 1068,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1210
+      ],
+      "forced": 1210,
+      "choices": [
+        1064,
+        148,
+        1081,
+        1210
+      ]
+    },
+    {
+      "start": 1069,
+      "end": 1071,
+      "exact": "we",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1215
+      ],
+      "forced": 1215,
+      "choices": [
+        1069,
+        185,
+        1110,
+        1215
+      ]
+    },
+    {
+      "start": 1072,
+      "end": 1076,
+      "exact": "here",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1218
+      ],
+      "forced": 1218,
+      "choices": [
+        1072,
+        326,
+        1028,
+        1218
+      ]
+    },
+    {
+      "start": 1077,
+      "end": 1083,
+      "exact": "highly",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1223
+      ],
+      "forced": 1223,
+      "choices": [
+        1077,
+        1223,
+        1223,
+        1223
+      ]
+    },
+    {
+      "start": 1084,
+      "end": 1091,
+      "exact": "resolve",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1230
+      ],
+      "forced": 1230,
+      "choices": [
+        1084,
+        1230,
+        1230,
+        1230
+      ]
+    },
+    {
+      "start": 1092,
+      "end": 1097,
+      "exact": "these",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        1243
+      ],
+      "forced": null,
+      "choices": [
+        1092,
+        1091,
+        1091,
+        null
+      ]
+    },
+    {
+      "start": 1098,
+      "end": 1102,
+      "exact": "dead",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1249
+      ],
+      "forced": 1249,
+      "choices": [
+        1098,
+        680,
+        1105,
+        1249
+      ]
+    },
+    {
+      "start": 1103,
+      "end": 1108,
+      "exact": "shall",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1254
+      ],
+      "forced": 1254,
+      "choices": [
+        1103,
+        1254,
+        1254,
+        1254
+      ]
+    },
+    {
+      "start": 1109,
+      "end": 1112,
+      "exact": "not",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1260
+      ],
+      "forced": 1260,
+      "choices": [
+        1109,
+        588,
+        1260,
+        1260
+      ]
+    },
+    {
+      "start": 1113,
+      "end": 1117,
+      "exact": "have",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1264
+      ],
+      "forced": 1264,
+      "choices": [
+        1113,
+        370,
+        965,
+        1264
+      ]
+    },
+    {
+      "start": 1118,
+      "end": 1122,
+      "exact": "died",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1269
+      ],
+      "forced": 1269,
+      "choices": [
+        1118,
+        1269,
+        1269,
+        1269
+      ]
+    },
+    {
+      "start": 1123,
+      "end": 1125,
+      "exact": "in",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1274
+      ],
+      "forced": 1274,
+      "choices": [
+        1123,
+        72,
+        1118,
+        1274
+      ]
+    },
+    {
+      "start": 1126,
+      "end": 1130,
+      "exact": "vain",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1277
+      ],
+      "forced": 1277,
+      "choices": [
+        1126,
+        1277,
+        1277,
+        1277
+      ]
+    },
+    {
+      "start": 1132,
+      "end": 1136,
+      "exact": "that",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1283
+      ],
+      "forced": 1283,
+      "choices": [
+        1132,
+        148,
+        1140,
+        1283
+      ]
+    },
+    {
+      "start": 1137,
+      "end": 1140,
+      "exact": "the",
+      "status": "broken",
+      "breakExtra": 0,
+      "possible": [],
+      "forced": null,
+      "choices": [
+        1137,
+        37,
+        1161,
+        null
+      ]
+    },
+    {
+      "start": 1141,
+      "end": 1147,
+      "exact": "nation",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1293
+      ],
+      "forced": 1293,
+      "choices": [
+        1141,
+        85,
+        1293,
+        1293
+      ]
+    },
+    {
+      "start": 1149,
+      "end": 1154,
+      "exact": "shall",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1300
+      ],
+      "forced": 1300,
+      "choices": [
+        1149,
+        1254,
+        1254,
+        1300
+      ]
+    },
+    {
+      "start": 1155,
+      "end": 1159,
+      "exact": "have",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1306
+      ],
+      "forced": 1306,
+      "choices": [
+        1155,
+        370,
+        1264,
+        1306
+      ]
+    },
+    {
+      "start": 1160,
+      "end": 1161,
+      "exact": "a",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1311
+      ],
+      "forced": 1311,
+      "choices": [
+        1160,
+        11,
+        1172,
+        1311
+      ]
+    },
+    {
+      "start": 1162,
+      "end": 1165,
+      "exact": "new",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1313
+      ],
+      "forced": 1313,
+      "choices": [
+        1162,
+        81,
+        1313,
+        1313
+      ]
+    },
+    {
+      "start": 1166,
+      "end": 1171,
+      "exact": "birth",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1317
+      ],
+      "forced": 1317,
+      "choices": [
+        1166,
+        1317,
+        1317,
+        1317
+      ]
+    },
+    {
+      "start": 1172,
+      "end": 1174,
+      "exact": "of",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1323
+      ],
+      "forced": 1323,
+      "choices": [
+        1172,
+        354,
+        1198,
+        1323
+      ]
+    },
+    {
+      "start": 1175,
+      "end": 1182,
+      "exact": "freedom",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1326
+      ],
+      "forced": 1326,
+      "choices": [
+        1175,
+        1326,
+        1326,
+        1326
+      ]
+    },
+    {
+      "start": 1184,
+      "end": 1187,
+      "exact": "and",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1335
+      ],
+      "forced": 1335,
+      "choices": [
+        1184,
+        11,
+        1335,
+        1335
+      ]
+    },
+    {
+      "start": 1188,
+      "end": 1192,
+      "exact": "that",
+      "status": "ambiguous",
+      "breakExtra": 0,
+      "possible": [
+        1339
+      ],
+      "forced": null,
+      "choices": [
+        1188,
+        148,
+        1210,
+        1339
+      ]
+    },
+    {
+      "start": 1193,
+      "end": 1203,
+      "exact": "government",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1349
+      ],
+      "forced": 1349,
+      "choices": [
+        1193,
+        1349,
+        1349,
+        1349
+      ]
+    },
+    {
+      "start": 1204,
+      "end": 1206,
+      "exact": "of",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1360
+      ],
+      "forced": 1360,
+      "choices": [
+        1204,
+        354,
+        1198,
+        1360
+      ]
+    },
+    {
+      "start": 1207,
+      "end": 1210,
+      "exact": "the",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1363
+      ],
+      "forced": 1363,
+      "choices": [
+        1207,
+        37,
+        1176,
+        1363
+      ]
+    },
+    {
+      "start": 1211,
+      "end": 1217,
+      "exact": "people",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1367
+      ],
+      "forced": 1367,
+      "choices": [
+        1211,
+        1367,
+        1367,
+        1367
+      ]
+    },
+    {
+      "start": 1218,
+      "end": 1220,
+      "exact": "by",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1375
+      ],
+      "forced": 1375,
+      "choices": [
+        1218,
+        1375,
+        1375,
+        1375
+      ]
+    },
+    {
+      "start": 1221,
+      "end": 1224,
+      "exact": "the",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1378
+      ],
+      "forced": 1378,
+      "choices": [
+        1221,
+        37,
+        1243,
+        1378
+      ]
+    },
+    {
+      "start": 1225,
+      "end": 1231,
+      "exact": "people",
+      "status": "forced",
+      "breakExtra": 1,
+      "possible": [
+        1382
+      ],
+      "forced": 1382,
+      "choices": [
+        1225,
+        1367,
+        1367,
+        1382
+      ]
+    },
+    {
+      "start": 1232,
+      "end": 1235,
+      "exact": "for",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1390
+      ],
+      "forced": 1390,
+      "choices": [
+        1232,
+        51,
+        1151,
+        1390
+      ]
+    },
+    {
+      "start": 1236,
+      "end": 1239,
+      "exact": "the",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1394
+      ],
+      "forced": 1394,
+      "choices": [
+        1236,
+        37,
+        1243,
+        1394
+      ]
+    },
+    {
+      "start": 1240,
+      "end": 1246,
+      "exact": "people",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1398
+      ],
+      "forced": 1398,
+      "choices": [
+        1240,
+        1367,
+        1367,
+        1398
+      ]
+    },
+    {
+      "start": 1248,
+      "end": 1253,
+      "exact": "shall",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1406
+      ],
+      "forced": 1406,
+      "choices": [
+        1248,
+        1254,
+        1254,
+        1406
+      ]
+    },
+    {
+      "start": 1254,
+      "end": 1257,
+      "exact": "not",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1412
+      ],
+      "forced": 1412,
+      "choices": [
+        1254,
+        588,
+        1260,
+        1412
+      ]
+    },
+    {
+      "start": 1258,
+      "end": 1264,
+      "exact": "perish",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1416
+      ],
+      "forced": 1416,
+      "choices": [
+        1258,
+        1416,
+        1416,
+        1416
+      ]
+    },
+    {
+      "start": 1265,
+      "end": 1269,
+      "exact": "from",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1423
+      ],
+      "forced": 1423,
+      "choices": [
+        1265,
+        1086,
+        1423,
+        1423
+      ]
+    },
+    {
+      "start": 1270,
+      "end": 1273,
+      "exact": "the",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1428
+      ],
+      "forced": 1428,
+      "choices": [
+        1270,
+        37,
+        1243,
+        1428
+      ]
+    },
+    {
+      "start": 1274,
+      "end": 1279,
+      "exact": "earth",
+      "status": "forced",
+      "breakExtra": 2,
+      "possible": [
+        1432
+      ],
+      "forced": 1432,
+      "choices": [
+        1274,
+        1432,
+        1432,
+        1432
+      ]
+    }
+  ]
+}

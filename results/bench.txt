@@ -1,0 +1,11 @@
+v24.22.3 linux x64 AMD EPYC 9V74 80-Core Processor
+{"mode":"fixed","kind":"repeat","seed":48297,"ms":0.27109400000000505,"peakKiB":29388,"selected":100}
+{"mode":"first","kind":"repeat","seed":48297,"ms":9.570088999999996,"peakKiB":32844,"selected":100}
+{"mode":"nearest","kind":"repeat","seed":48297,"ms":17.626158000000004,"peakKiB":36556,"selected":100}
+{"mode":"single","kind":"repeat","seed":48297,"ms":141.881015,"peakKiB":68144,"selected":100}
+{"mode":"audit","kind":"repeat","seed":48297,"ms":524.469327,"peakKiB":116500,"selected":100}
+{"mode":"fixed","kind":"edited","seed":48297,"ms":0.07796799999999848,"peakKiB":29772,"selected":100}
+{"mode":"first","kind":"edited","seed":48297,"ms":2.0185689999999994,"peakKiB":31948,"selected":25}
+{"mode":"nearest","kind":"edited","seed":48297,"ms":2.897292,"peakKiB":31820,"selected":25}
+{"mode":"single","kind":"edited","seed":48297,"ms":90.494091,"peakKiB":68460,"selected":23}
+{"mode":"audit","kind":"edited","seed":48297,"ms":398.837953,"peakKiB":104164,"selected":23}
